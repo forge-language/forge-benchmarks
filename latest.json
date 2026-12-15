@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "measured_at": "2026-12-14T12:57:20.470784+00:00",
+  "measured_at": "2026-12-15T10:42:19.619921+00:00",
   "source_revisions": {
     "forge": "ad2ec57fbc72f9a1a55b8dee9659d046d058a254",
     "forge-runtime": "715cf10d497ee161bd6c58d8a7383d510f3419b3",
@@ -13,14 +13,14 @@
     "forge-stdlib": true,
     "forge-benchmarks": true
   },
-  "run_url": "https://github.com/forge-language/forge-benchmarks/actions/runs/49291318633",
+  "run_url": "https://github.com/forge-language/forge-benchmarks/actions/runs/49521205025",
   "environment": {
-    "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.43",
-    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "os": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.43",
+    "cpu": "Intel(R) Xeon(R) 6975P-C",
     "logical_cpus": 4,
     "compiler": "cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0",
     "python": "3.14.4",
-    "runner": "GitHub Actions 1000001348",
+    "runner": "GitHub Actions 1000001350",
     "runner_os": "Linux"
   },
   "scope": "Shared host; bounded CPU/parser/scheduler API workloads, not application request throughput. Parser timing excludes fixture construction/free; scheduler timing excludes task creation; string legacy/new algorithms execute in fixed order. CI hosts vary; compare matching environments.",
@@ -30,40 +30,40 @@
       {
         "case": "dispatch_10000_1",
         "wall_ms": {
-          "median": 0.583,
-          "min": 0.574,
-          "max": 0.642
+          "median": 0.72,
+          "min": 0.701,
+          "max": 0.786
         },
         "process_cpu_ms": {
-          "median": 0.589,
-          "min": 0.581,
-          "max": 0.64
+          "median": 0.726,
+          "min": 0.706,
+          "max": 0.798
         }
       },
       {
         "case": "dispatch_10000_4",
         "wall_ms": {
-          "median": 2.832,
-          "min": 2.724,
-          "max": 2.867
+          "median": 4.005,
+          "min": 3.965,
+          "max": 4.108
         },
         "process_cpu_ms": {
-          "median": 8.282,
-          "min": 8.112,
-          "max": 8.557
+          "median": 12.34,
+          "min": 11.815,
+          "max": 12.411
         }
       },
       {
         "case": "idle_50ms",
         "wall_ms": {
-          "median": 50.307,
-          "min": 50.273,
-          "max": 50.326
+          "median": 50.335,
+          "min": 50.222,
+          "max": 50.416
         },
         "process_cpu_ms": {
-          "median": 0.549,
-          "min": 0.463,
-          "max": 0.578
+          "median": 0.357,
+          "min": 0.34,
+          "max": 0.404
         }
       }
     ],
@@ -73,194 +73,194 @@
         "bytes": 4096,
         "algorithms": {
           "builder": {
-            "median_seconds": 6.522e-06,
-            "min_seconds": 6.342e-06,
-            "max_seconds": 6.713e-06
+            "median_seconds": 3.435e-06,
+            "min_seconds": 3.226e-06,
+            "max_seconds": 3.668e-06
           },
           "legacy": {
-            "median_seconds": 0.003773632,
-            "min_seconds": 0.003695324,
-            "max_seconds": 0.003798699
+            "median_seconds": 0.002359801,
+            "min_seconds": 0.002237802,
+            "max_seconds": 0.002498877
           }
         },
-        "speedup": 578.6004293161607
+        "speedup": 686.9871906841339
       },
       {
         "operation": "append",
         "bytes": 16384,
         "algorithms": {
           "builder": {
-            "median_seconds": 2.5728e-05,
-            "min_seconds": 2.5037e-05,
-            "max_seconds": 2.5988e-05
+            "median_seconds": 1.1949e-05,
+            "min_seconds": 1.0909e-05,
+            "max_seconds": 1.2345e-05
           },
           "legacy": {
-            "median_seconds": 0.053295635,
-            "min_seconds": 0.052412313,
-            "max_seconds": 0.054677516
+            "median_seconds": 0.036339152,
+            "min_seconds": 0.035303121,
+            "max_seconds": 0.039798667
           }
         },
-        "speedup": 2071.503226057214
+        "speedup": 3041.187714453092
       },
       {
         "operation": "append_slice",
         "bytes": 4096,
         "algorithms": {
           "substring": {
-            "median_seconds": 6.422e-06,
-            "min_seconds": 6.212e-06,
-            "max_seconds": 6.672e-06
+            "median_seconds": 5.71e-06,
+            "min_seconds": 4.714e-06,
+            "max_seconds": 1.8649e-05
           },
           "view": {
-            "median_seconds": 1.162e-06,
-            "min_seconds": 1.113e-06,
-            "max_seconds": 1.212e-06
+            "median_seconds": 9.75e-07,
+            "min_seconds": 9.09e-07,
+            "max_seconds": 1.054e-06
           }
         },
-        "speedup": 5.526678141135972
+        "speedup": 5.856410256410257
       },
       {
         "operation": "append_slice",
         "bytes": 16384,
         "algorithms": {
           "substring": {
-            "median_seconds": 6.2577e-05,
-            "min_seconds": 6.2087e-05,
-            "max_seconds": 6.3229e-05
+            "median_seconds": 4.8747e-05,
+            "min_seconds": 4.701e-05,
+            "max_seconds": 4.9773e-05
           },
           "view": {
-            "median_seconds": 3.287e-06,
-            "min_seconds": 3.206e-06,
-            "max_seconds": 3.356e-06
+            "median_seconds": 2.378e-06,
+            "min_seconds": 2.357e-06,
+            "max_seconds": 2.575e-06
           }
         },
-        "speedup": 19.03772436872528
+        "speedup": 20.49915895710681
       },
       {
         "operation": "append_slice",
         "bytes": 65536,
         "algorithms": {
           "substring": {
-            "median_seconds": 0.001391178,
-            "min_seconds": 0.001388683,
-            "max_seconds": 0.001398753
+            "median_seconds": 0.00093387,
+            "min_seconds": 0.000910332,
+            "max_seconds": 0.000977533
           },
           "view": {
-            "median_seconds": 1.608e-05,
-            "min_seconds": 1.5379e-05,
-            "max_seconds": 1.7653e-05
+            "median_seconds": 1.0378e-05,
+            "min_seconds": 1.0163e-05,
+            "max_seconds": 1.1075e-05
           }
         },
-        "speedup": 86.51604477611941
+        "speedup": 89.98554634804394
       },
       {
         "operation": "match",
         "bytes": 4096,
         "algorithms": {
           "substring": {
-            "median_seconds": 0.000156906,
-            "min_seconds": 0.000156485,
-            "max_seconds": 0.000209945
+            "median_seconds": 0.000163185,
+            "min_seconds": 0.000158615,
+            "max_seconds": 0.000175288
           },
           "view": {
-            "median_seconds": 8.916e-06,
-            "min_seconds": 8.906e-06,
-            "max_seconds": 8.917e-06
+            "median_seconds": 1.0925e-05,
+            "min_seconds": 1.0653e-05,
+            "max_seconds": 1.6867e-05
           }
         },
-        "speedup": 17.598250336473754
+        "speedup": 14.936842105263157
       },
       {
         "operation": "match",
         "bytes": 16384,
         "algorithms": {
           "substring": {
-            "median_seconds": 0.000474724,
-            "min_seconds": 0.000466167,
-            "max_seconds": 0.000604227
+            "median_seconds": 0.000374042,
+            "min_seconds": 0.000361903,
+            "max_seconds": 0.000386192
           },
           "view": {
-            "median_seconds": 8.997e-06,
-            "min_seconds": 8.977e-06,
-            "max_seconds": 9.638e-06
+            "median_seconds": 1.0924e-05,
+            "min_seconds": 1.0637e-05,
+            "max_seconds": 1.1068e-05
           }
         },
-        "speedup": 52.764699344225846
+        "speedup": 34.24038813621384
       },
       {
         "operation": "match",
         "bytes": 65536,
         "algorithms": {
           "substring": {
-            "median_seconds": 0.002760064,
-            "min_seconds": 0.002744134,
-            "max_seconds": 0.002762438
+            "median_seconds": 0.001806014,
+            "min_seconds": 0.001798077,
+            "max_seconds": 0.001825288
           },
           "view": {
-            "median_seconds": 9.578e-06,
-            "min_seconds": 9.547e-06,
-            "max_seconds": 1.0149e-05
+            "median_seconds": 1.0965e-05,
+            "min_seconds": 1.0955e-05,
+            "max_seconds": 1.1252e-05
           }
         },
-        "speedup": 288.16704948841095
+        "speedup": 164.70715914272688
       },
       {
         "operation": "scan",
         "bytes": 4096,
         "algorithms": {
           "legacy": {
-            "median_seconds": 0.000104536,
-            "min_seconds": 0.000104247,
-            "max_seconds": 0.000155582
+            "median_seconds": 0.000137036,
+            "min_seconds": 0.00013343,
+            "max_seconds": 0.000149494
           },
           "view": {
-            "median_seconds": 1.1912e-05,
-            "min_seconds": 1.0971e-05,
-            "max_seconds": 1.2844e-05
+            "median_seconds": 7.271e-06,
+            "min_seconds": 7.197e-06,
+            "max_seconds": 7.823e-06
           }
         },
-        "speedup": 8.77568838146407
+        "speedup": 18.846926144959426
       },
       {
         "operation": "scan",
         "bytes": 16384,
         "algorithms": {
           "legacy": {
-            "median_seconds": 0.001703426,
-            "min_seconds": 0.001649184,
-            "max_seconds": 0.001716701
+            "median_seconds": 0.001393765,
+            "min_seconds": 0.001339243,
+            "max_seconds": 0.001669484
           },
           "view": {
-            "median_seconds": 1.0319e-05,
-            "min_seconds": 1.0279e-05,
-            "max_seconds": 1.032e-05
+            "median_seconds": 8.821e-06,
+            "min_seconds": 8.776e-06,
+            "max_seconds": 1.9004e-05
           }
         },
-        "speedup": 165.07665471460413
+        "speedup": 158.0053281940823
       },
       {
         "operation": "scan",
         "bytes": 65536,
         "algorithms": {
           "legacy": {
-            "median_seconds": 0.043208723,
-            "min_seconds": 0.043168217,
-            "max_seconds": 0.04342442
+            "median_seconds": 0.028511728,
+            "min_seconds": 0.02832079,
+            "max_seconds": 0.028676957
           },
           "view": {
-            "median_seconds": 4.1288e-05,
-            "min_seconds": 4.1208e-05,
-            "max_seconds": 4.1298e-05
+            "median_seconds": 3.421e-05,
+            "min_seconds": 3.4123e-05,
+            "max_seconds": 3.5005e-05
           }
         },
-        "speedup": 1046.5201269133888
+        "speedup": 833.4325635779012
       }
     ],
     "parser": {
       "parse_seconds": {
-        "median": 0.23436914,
-        "min": 0.223463838,
-        "max": 0.23528119
+        "median": 0.163538825,
+        "min": 0.159740123,
+        "max": 0.16510573
       },
       "realloc_calls": {
         "median": 225,
@@ -276,140 +276,140 @@
         "repeat": 1,
         "coroutines": 10000.0,
         "workers": 1.0,
-        "wall_ms": 0.642,
-        "process_cpu_ms": 0.64,
+        "wall_ms": 0.769,
+        "process_cpu_ms": 0.779,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.642,0.640,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.769,0.779,10000\n"
       },
       {
         "case": "dispatch_10000_4",
         "repeat": 1,
         "coroutines": 10000.0,
         "workers": 4.0,
-        "wall_ms": 2.867,
-        "process_cpu_ms": 8.557,
+        "wall_ms": 4.023,
+        "process_cpu_ms": 12.411,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,2.867,8.557,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,4.023,12.411,10000\n"
       },
       {
         "case": "idle_50ms",
         "repeat": 1,
         "wait_ms": 50.0,
-        "wall_ms": 50.326,
-        "process_cpu_ms": 0.549,
-        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.326,0.549\n"
+        "wall_ms": 50.335,
+        "process_cpu_ms": 0.34,
+        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.335,0.340\n"
       },
       {
         "case": "idle_50ms",
         "repeat": 2,
         "wait_ms": 50.0,
-        "wall_ms": 50.323,
-        "process_cpu_ms": 0.551,
-        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.323,0.551\n"
+        "wall_ms": 50.416,
+        "process_cpu_ms": 0.404,
+        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.416,0.404\n"
       },
       {
         "case": "dispatch_10000_4",
         "repeat": 2,
         "coroutines": 10000.0,
         "workers": 4.0,
-        "wall_ms": 2.839,
-        "process_cpu_ms": 8.484,
+        "wall_ms": 4.108,
+        "process_cpu_ms": 12.397,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,2.839,8.484,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,4.108,12.397,10000\n"
       },
       {
         "case": "dispatch_10000_1",
         "repeat": 2,
         "coroutines": 10000.0,
         "workers": 1.0,
-        "wall_ms": 0.574,
-        "process_cpu_ms": 0.588,
+        "wall_ms": 0.786,
+        "process_cpu_ms": 0.798,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.574,0.588,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.786,0.798,10000\n"
       },
       {
         "case": "dispatch_10000_1",
         "repeat": 3,
         "coroutines": 10000.0,
         "workers": 1.0,
-        "wall_ms": 0.583,
-        "process_cpu_ms": 0.581,
+        "wall_ms": 0.713,
+        "process_cpu_ms": 0.718,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.583,0.581,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.713,0.718,10000\n"
       },
       {
         "case": "dispatch_10000_4",
         "repeat": 3,
         "coroutines": 10000.0,
         "workers": 4.0,
-        "wall_ms": 2.724,
-        "process_cpu_ms": 8.112,
+        "wall_ms": 4.005,
+        "process_cpu_ms": 12.34,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,2.724,8.112,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,4.005,12.340,10000\n"
       },
       {
         "case": "idle_50ms",
         "repeat": 3,
         "wait_ms": 50.0,
-        "wall_ms": 50.273,
-        "process_cpu_ms": 0.463,
-        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.273,0.463\n"
+        "wall_ms": 50.222,
+        "process_cpu_ms": 0.348,
+        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.222,0.348\n"
       },
       {
         "case": "idle_50ms",
         "repeat": 4,
         "wait_ms": 50.0,
-        "wall_ms": 50.295,
-        "process_cpu_ms": 0.521,
-        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.295,0.521\n"
+        "wall_ms": 50.406,
+        "process_cpu_ms": 0.386,
+        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.406,0.386\n"
       },
       {
         "case": "dispatch_10000_4",
         "repeat": 4,
         "coroutines": 10000.0,
         "workers": 4.0,
-        "wall_ms": 2.755,
-        "process_cpu_ms": 8.282,
+        "wall_ms": 3.965,
+        "process_cpu_ms": 11.815,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,2.755,8.282,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,3.965,11.815,10000\n"
       },
       {
         "case": "dispatch_10000_1",
         "repeat": 4,
         "coroutines": 10000.0,
         "workers": 1.0,
-        "wall_ms": 0.579,
-        "process_cpu_ms": 0.589,
+        "wall_ms": 0.72,
+        "process_cpu_ms": 0.726,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.579,0.589,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.720,0.726,10000\n"
       },
       {
         "case": "dispatch_10000_1",
         "repeat": 5,
         "coroutines": 10000.0,
         "workers": 1.0,
-        "wall_ms": 0.583,
-        "process_cpu_ms": 0.592,
+        "wall_ms": 0.701,
+        "process_cpu_ms": 0.706,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.583,0.592,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,1,0.701,0.706,10000\n"
       },
       {
         "case": "dispatch_10000_4",
         "repeat": 5,
         "coroutines": 10000.0,
         "workers": 4.0,
-        "wall_ms": 2.832,
-        "process_cpu_ms": 8.163,
+        "wall_ms": 3.998,
+        "process_cpu_ms": 12.3,
         "completed": 10000.0,
-        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,2.832,8.163,10000\n"
+        "raw_csv": "coroutines,workers,wall_ms,process_cpu_ms,completed\n10000,4,3.998,12.300,10000\n"
       },
       {
         "case": "idle_50ms",
         "repeat": 5,
         "wait_ms": 50.0,
-        "wall_ms": 50.307,
-        "process_cpu_ms": 0.578,
-        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.307,0.578\n"
+        "wall_ms": 50.328,
+        "process_cpu_ms": 0.357,
+        "raw_csv": "wait_ms,wall_ms,process_cpu_ms\n50,50.328,0.357\n"
       }
     ],
     "strings": [
@@ -417,7 +417,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.000155582,
+        "seconds": 0.000137394,
         "checksum": 491520,
         "repeat": 1
       },
@@ -425,7 +425,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.2844e-05,
+        "seconds": 7.823e-06,
         "checksum": 491520,
         "repeat": 1
       },
@@ -433,7 +433,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.003798699,
+        "seconds": 0.002498877,
         "checksum": 4096,
         "repeat": 1
       },
@@ -441,7 +441,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 4096,
-        "seconds": 6.523e-06,
+        "seconds": 3.668e-06,
         "checksum": 4096,
         "repeat": 1
       },
@@ -449,7 +449,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 0.000156906,
+        "seconds": 0.00016402,
         "checksum": 4096,
         "repeat": 1
       },
@@ -457,7 +457,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 8.916e-06,
+        "seconds": 1.0891e-05,
         "checksum": 4096,
         "repeat": 1
       },
@@ -465,7 +465,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 6.452e-06,
+        "seconds": 5.289e-06,
         "checksum": 4096,
         "repeat": 1
       },
@@ -473,7 +473,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.162e-06,
+        "seconds": 9.48e-07,
         "checksum": 4096,
         "repeat": 1
       },
@@ -481,7 +481,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.001703426,
+        "seconds": 0.001393765,
         "checksum": 1966080,
         "repeat": 1
       },
@@ -489,7 +489,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 1.029e-05,
+        "seconds": 1.9004e-05,
         "checksum": 1966080,
         "repeat": 1
       },
@@ -497,7 +497,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.053295635,
+        "seconds": 0.036339152,
         "checksum": 16384,
         "repeat": 1
       },
@@ -505,7 +505,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 16384,
-        "seconds": 2.5728e-05,
+        "seconds": 1.1949e-05,
         "checksum": 16384,
         "repeat": 1
       },
@@ -513,7 +513,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 0.000604227,
+        "seconds": 0.000383412,
         "checksum": 4096,
         "repeat": 1
       },
@@ -521,7 +521,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 9.638e-06,
+        "seconds": 1.1053e-05,
         "checksum": 4096,
         "repeat": 1
       },
@@ -529,7 +529,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 6.3229e-05,
+        "seconds": 4.9773e-05,
         "checksum": 16384,
         "repeat": 1
       },
@@ -537,7 +537,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 3.287e-06,
+        "seconds": 2.357e-06,
         "checksum": 16384,
         "repeat": 1
       },
@@ -545,7 +545,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 65536,
-        "seconds": 0.043198344,
+        "seconds": 0.028647414,
         "checksum": 7864320,
         "repeat": 1
       },
@@ -553,7 +553,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 4.1288e-05,
+        "seconds": 3.421e-05,
         "checksum": 7864320,
         "repeat": 1
       },
@@ -561,7 +561,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.002759543,
+        "seconds": 0.001806014,
         "checksum": 4096,
         "repeat": 1
       },
@@ -569,7 +569,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 1.0129e-05,
+        "seconds": 1.0963e-05,
         "checksum": 4096,
         "repeat": 1
       },
@@ -577,7 +577,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.001388683,
+        "seconds": 0.000977533,
         "checksum": 65536,
         "repeat": 1
       },
@@ -585,7 +585,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 1.5379e-05,
+        "seconds": 1.0617e-05,
         "checksum": 65536,
         "repeat": 1
       },
@@ -593,7 +593,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.000104427,
+        "seconds": 0.000137036,
         "checksum": 491520,
         "repeat": 2
       },
@@ -601,7 +601,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.1602e-05,
+        "seconds": 7.197e-06,
         "checksum": 491520,
         "repeat": 2
       },
@@ -609,7 +609,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.003695324,
+        "seconds": 0.002385815,
         "checksum": 4096,
         "repeat": 2
       },
@@ -617,7 +617,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 4096,
-        "seconds": 6.713e-06,
+        "seconds": 3.494e-06,
         "checksum": 4096,
         "repeat": 2
       },
@@ -625,7 +625,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 0.000156485,
+        "seconds": 0.000161572,
         "checksum": 4096,
         "repeat": 2
       },
@@ -633,7 +633,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 8.906e-06,
+        "seconds": 1.0925e-05,
         "checksum": 4096,
         "repeat": 2
       },
@@ -641,7 +641,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 6.242e-06,
+        "seconds": 1.8649e-05,
         "checksum": 4096,
         "repeat": 2
       },
@@ -649,7 +649,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.162e-06,
+        "seconds": 1.054e-06,
         "checksum": 4096,
         "repeat": 2
       },
@@ -657,7 +657,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.001656858,
+        "seconds": 0.001669484,
         "checksum": 1966080,
         "repeat": 2
       },
@@ -665,7 +665,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 1.0279e-05,
+        "seconds": 1.2765e-05,
         "checksum": 1966080,
         "repeat": 2
       },
@@ -673,7 +673,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.054569603,
+        "seconds": 0.039798667,
         "checksum": 16384,
         "repeat": 2
       },
@@ -681,7 +681,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 16384,
-        "seconds": 2.5988e-05,
+        "seconds": 1.2345e-05,
         "checksum": 16384,
         "repeat": 2
       },
@@ -689,7 +689,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 0.000475164,
+        "seconds": 0.000366786,
         "checksum": 4096,
         "repeat": 2
       },
@@ -697,7 +697,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 8.997e-06,
+        "seconds": 1.0924e-05,
         "checksum": 4096,
         "repeat": 2
       },
@@ -705,7 +705,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 6.2628e-05,
+        "seconds": 4.8985e-05,
         "checksum": 16384,
         "repeat": 2
       },
@@ -713,7 +713,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 3.306e-06,
+        "seconds": 2.378e-06,
         "checksum": 16384,
         "repeat": 2
       },
@@ -721,7 +721,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 65536,
-        "seconds": 0.04342442,
+        "seconds": 0.028676957,
         "checksum": 7864320,
         "repeat": 2
       },
@@ -729,7 +729,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 4.1298e-05,
+        "seconds": 3.4243e-05,
         "checksum": 7864320,
         "repeat": 2
       },
@@ -737,7 +737,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.002760976,
+        "seconds": 0.001825288,
         "checksum": 4096,
         "repeat": 2
       },
@@ -745,7 +745,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 9.578e-06,
+        "seconds": 1.0988e-05,
         "checksum": 4096,
         "repeat": 2
       },
@@ -753,7 +753,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.001398753,
+        "seconds": 0.000957959,
         "checksum": 65536,
         "repeat": 2
       },
@@ -761,7 +761,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 1.6341e-05,
+        "seconds": 1.1075e-05,
         "checksum": 65536,
         "repeat": 2
       },
@@ -769,7 +769,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.000104536,
+        "seconds": 0.00013343,
         "checksum": 491520,
         "repeat": 3
       },
@@ -777,7 +777,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.0971e-05,
+        "seconds": 7.257e-06,
         "checksum": 491520,
         "repeat": 3
       },
@@ -785,7 +785,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.003780094,
+        "seconds": 0.002359801,
         "checksum": 4096,
         "repeat": 3
       },
@@ -793,7 +793,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 4096,
-        "seconds": 6.522e-06,
+        "seconds": 3.435e-06,
         "checksum": 4096,
         "repeat": 3
       },
@@ -801,7 +801,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 0.000157236,
+        "seconds": 0.000175288,
         "checksum": 4096,
         "repeat": 3
       },
@@ -809,7 +809,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 8.917e-06,
+        "seconds": 1.0653e-05,
         "checksum": 4096,
         "repeat": 3
       },
@@ -817,7 +817,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 6.672e-06,
+        "seconds": 4.714e-06,
         "checksum": 4096,
         "repeat": 3
       },
@@ -825,7 +825,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.122e-06,
+        "seconds": 9.09e-07,
         "checksum": 4096,
         "repeat": 3
       },
@@ -833,7 +833,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.001716701,
+        "seconds": 0.001339243,
         "checksum": 1966080,
         "repeat": 3
       },
@@ -841,7 +841,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 1.032e-05,
+        "seconds": 8.777e-06,
         "checksum": 1966080,
         "repeat": 3
       },
@@ -849,7 +849,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.052412313,
+        "seconds": 0.035503042,
         "checksum": 16384,
         "repeat": 3
       },
@@ -857,7 +857,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 16384,
-        "seconds": 2.5579e-05,
+        "seconds": 1.1994e-05,
         "checksum": 16384,
         "repeat": 3
       },
@@ -865,7 +865,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 0.000474724,
+        "seconds": 0.000386192,
         "checksum": 4096,
         "repeat": 3
       },
@@ -873,7 +873,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 9.006e-06,
+        "seconds": 1.1068e-05,
         "checksum": 4096,
         "repeat": 3
       },
@@ -881,7 +881,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 6.2186e-05,
+        "seconds": 4.8747e-05,
         "checksum": 16384,
         "repeat": 3
       },
@@ -889,7 +889,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 3.206e-06,
+        "seconds": 2.575e-06,
         "checksum": 16384,
         "repeat": 3
       },
@@ -897,7 +897,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 65536,
-        "seconds": 0.043208723,
+        "seconds": 0.028511728,
         "checksum": 7864320,
         "repeat": 3
       },
@@ -905,7 +905,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 4.1208e-05,
+        "seconds": 3.5005e-05,
         "checksum": 7864320,
         "repeat": 3
       },
@@ -913,7 +913,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.002760064,
+        "seconds": 0.001817611,
         "checksum": 4096,
         "repeat": 3
       },
@@ -921,7 +921,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 9.548e-06,
+        "seconds": 1.1252e-05,
         "checksum": 4096,
         "repeat": 3
       },
@@ -929,7 +929,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.001390908,
+        "seconds": 0.00093387,
         "checksum": 65536,
         "repeat": 3
       },
@@ -937,7 +937,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 1.7653e-05,
+        "seconds": 1.0378e-05,
         "checksum": 65536,
         "repeat": 3
       },
@@ -945,7 +945,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.000104247,
+        "seconds": 0.000133505,
         "checksum": 491520,
         "repeat": 4
       },
@@ -953,7 +953,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.1912e-05,
+        "seconds": 7.275e-06,
         "checksum": 491520,
         "repeat": 4
       },
@@ -961,7 +961,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.003773632,
+        "seconds": 0.002329203,
         "checksum": 4096,
         "repeat": 4
       },
@@ -969,7 +969,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 4096,
-        "seconds": 6.342e-06,
+        "seconds": 3.348e-06,
         "checksum": 4096,
         "repeat": 4
       },
@@ -977,7 +977,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 0.000156875,
+        "seconds": 0.000163185,
         "checksum": 4096,
         "repeat": 4
       },
@@ -985,7 +985,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 8.907e-06,
+        "seconds": 1.093e-05,
         "checksum": 4096,
         "repeat": 4
       },
@@ -993,7 +993,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 6.212e-06,
+        "seconds": 6.065e-06,
         "checksum": 4096,
         "repeat": 4
       },
@@ -1001,7 +1001,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.113e-06,
+        "seconds": 1.03e-06,
         "checksum": 4096,
         "repeat": 4
       },
@@ -1009,7 +1009,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.00171656,
+        "seconds": 0.001363962,
         "checksum": 1966080,
         "repeat": 4
       },
@@ -1017,7 +1017,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 1.0319e-05,
+        "seconds": 8.821e-06,
         "checksum": 1966080,
         "repeat": 4
       },
@@ -1025,7 +1025,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.054677516,
+        "seconds": 0.036876296,
         "checksum": 16384,
         "repeat": 4
       },
@@ -1033,7 +1033,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 16384,
-        "seconds": 2.5037e-05,
+        "seconds": 1.142e-05,
         "checksum": 16384,
         "repeat": 4
       },
@@ -1041,7 +1041,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 0.000466167,
+        "seconds": 0.000374042,
         "checksum": 4096,
         "repeat": 4
       },
@@ -1049,7 +1049,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 8.987e-06,
+        "seconds": 1.0637e-05,
         "checksum": 4096,
         "repeat": 4
       },
@@ -1057,7 +1057,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 6.2087e-05,
+        "seconds": 4.701e-05,
         "checksum": 16384,
         "repeat": 4
       },
@@ -1065,7 +1065,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 3.266e-06,
+        "seconds": 2.443e-06,
         "checksum": 16384,
         "repeat": 4
       },
@@ -1073,7 +1073,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 65536,
-        "seconds": 0.043168217,
+        "seconds": 0.02842713,
         "checksum": 7864320,
         "repeat": 4
       },
@@ -1081,7 +1081,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 4.1288e-05,
+        "seconds": 3.4123e-05,
         "checksum": 7864320,
         "repeat": 4
       },
@@ -1089,7 +1089,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.002744134,
+        "seconds": 0.001798077,
         "checksum": 4096,
         "repeat": 4
       },
@@ -1097,7 +1097,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 1.0149e-05,
+        "seconds": 1.0965e-05,
         "checksum": 4096,
         "repeat": 4
       },
@@ -1105,7 +1105,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.001397069,
+        "seconds": 0.000910332,
         "checksum": 65536,
         "repeat": 4
       },
@@ -1113,7 +1113,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 1.608e-05,
+        "seconds": 1.0163e-05,
         "checksum": 65536,
         "repeat": 4
       },
@@ -1121,7 +1121,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.000119075,
+        "seconds": 0.000149494,
         "checksum": 491520,
         "repeat": 5
       },
@@ -1129,7 +1129,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.2433e-05,
+        "seconds": 7.271e-06,
         "checksum": 491520,
         "repeat": 5
       },
@@ -1137,7 +1137,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 4096,
-        "seconds": 0.003729538,
+        "seconds": 0.002237802,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1145,7 +1145,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 4096,
-        "seconds": 6.452e-06,
+        "seconds": 3.226e-06,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1153,7 +1153,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 0.000209945,
+        "seconds": 0.000158615,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1161,7 +1161,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 8.917e-06,
+        "seconds": 1.6867e-05,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1169,7 +1169,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 4096,
-        "seconds": 6.422e-06,
+        "seconds": 5.71e-06,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1177,7 +1177,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 4096,
-        "seconds": 1.212e-06,
+        "seconds": 9.75e-07,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1185,7 +1185,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.001649184,
+        "seconds": 0.001400205,
         "checksum": 1966080,
         "repeat": 5
       },
@@ -1193,7 +1193,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 1.0319e-05,
+        "seconds": 8.776e-06,
         "checksum": 1966080,
         "repeat": 5
       },
@@ -1201,7 +1201,7 @@
         "operation": "append",
         "implementation": "legacy",
         "bytes": 16384,
-        "seconds": 0.052922283,
+        "seconds": 0.035303121,
         "checksum": 16384,
         "repeat": 5
       },
@@ -1209,7 +1209,7 @@
         "operation": "append",
         "implementation": "builder",
         "bytes": 16384,
-        "seconds": 2.5958e-05,
+        "seconds": 1.0909e-05,
         "checksum": 16384,
         "repeat": 5
       },
@@ -1217,7 +1217,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 0.000474242,
+        "seconds": 0.000361903,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1225,7 +1225,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 8.977e-06,
+        "seconds": 1.0744e-05,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1233,7 +1233,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 16384,
-        "seconds": 6.2577e-05,
+        "seconds": 4.7617e-05,
         "checksum": 16384,
         "repeat": 5
       },
@@ -1241,7 +1241,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 16384,
-        "seconds": 3.356e-06,
+        "seconds": 2.366e-06,
         "checksum": 16384,
         "repeat": 5
       },
@@ -1249,7 +1249,7 @@
         "operation": "scan",
         "implementation": "legacy",
         "bytes": 65536,
-        "seconds": 0.043278154,
+        "seconds": 0.02832079,
         "checksum": 7864320,
         "repeat": 5
       },
@@ -1257,7 +1257,7 @@
         "operation": "scan",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 4.1298e-05,
+        "seconds": 3.4132e-05,
         "checksum": 7864320,
         "repeat": 5
       },
@@ -1265,7 +1265,7 @@
         "operation": "match",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.002762438,
+        "seconds": 0.001800992,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1273,7 +1273,7 @@
         "operation": "match",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 9.547e-06,
+        "seconds": 1.0955e-05,
         "checksum": 4096,
         "repeat": 5
       },
@@ -1281,7 +1281,7 @@
         "operation": "append_slice",
         "implementation": "substring",
         "bytes": 65536,
-        "seconds": 0.001391178,
+        "seconds": 0.000920923,
         "checksum": 65536,
         "repeat": 5
       },
@@ -1289,7 +1289,7 @@
         "operation": "append_slice",
         "implementation": "view",
         "bytes": 65536,
-        "seconds": 1.607e-05,
+        "seconds": 1.0369e-05,
         "checksum": 65536,
         "repeat": 5
       }
@@ -1299,41 +1299,41 @@
         "repeat": 1,
         "declarations": 100000,
         "iterations": 15,
-        "parse_seconds": 0.234271517,
+        "parse_seconds": 0.161435724,
         "realloc_calls": 225,
-        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.234271517 realloc_calls=225\n"
+        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.161435724 realloc_calls=225\n"
       },
       {
         "repeat": 2,
         "declarations": 100000,
         "iterations": 15,
-        "parse_seconds": 0.234500915,
+        "parse_seconds": 0.163538825,
         "realloc_calls": 225,
-        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.234500915 realloc_calls=225\n"
+        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.163538825 realloc_calls=225\n"
       },
       {
         "repeat": 3,
         "declarations": 100000,
         "iterations": 15,
-        "parse_seconds": 0.23436914,
+        "parse_seconds": 0.163899634,
         "realloc_calls": 225,
-        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.234369140 realloc_calls=225\n"
+        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.163899634 realloc_calls=225\n"
       },
       {
         "repeat": 4,
         "declarations": 100000,
         "iterations": 15,
-        "parse_seconds": 0.223463838,
+        "parse_seconds": 0.16510573,
         "realloc_calls": 225,
-        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.223463838 realloc_calls=225\n"
+        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.165105730 realloc_calls=225\n"
       },
       {
         "repeat": 5,
         "declarations": 100000,
         "iterations": 15,
-        "parse_seconds": 0.23528119,
+        "parse_seconds": 0.159740123,
         "realloc_calls": 225,
-        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.235281190 realloc_calls=225\n"
+        "raw_stdout": "declarations=100000 iterations=15 parse_seconds=0.159740123 realloc_calls=225\n"
       }
     ]
   },
